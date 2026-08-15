@@ -1,0 +1,99 @@
+Wallet metrics scrape verification log -- 2026-08-15
+======================================================================
+
+[ShopeePay  ] [Instagram   ] socialblade.com                               -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='socialblade.com', port=443): Max retries exceeded with url: /instagram/user/shopeepay_id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[ShopeePay  ] [Instagram   ] instagram.com Googlebot crawl                 -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='www.instagram.com', port=443): Max retries exceeded with url: /shopeepay_id/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[ShopeePay  ] [Instagram   ] engagement-based likes estimate               -> failed
+    detail: per-post like data not available without an authenticated session
+[Dana       ] [Instagram   ] socialblade.com                               -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='socialblade.com', port=443): Max retries exceeded with url: /instagram/user/dana.id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[Dana       ] [Instagram   ] instagram.com Googlebot crawl                 -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='www.instagram.com', port=443): Max retries exceeded with url: /dana.id/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[Dana       ] [Instagram   ] engagement-based likes estimate               -> failed
+    detail: per-post like data not available without an authenticated session
+[OVO        ] [Instagram   ] socialblade.com                               -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='socialblade.com', port=443): Max retries exceeded with url: /instagram/user/ovo_id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[OVO        ] [Instagram   ] instagram.com Googlebot crawl                 -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='www.instagram.com', port=443): Max retries exceeded with url: /ovo_id/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[OVO        ] [Instagram   ] engagement-based likes estimate               -> failed
+    detail: per-post like data not available without an authenticated session
+[GoPay      ] [Instagram   ] socialblade.com                               -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='socialblade.com', port=443): Max retries exceeded with url: /instagram/user/gopayindonesia (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[GoPay      ] [Instagram   ] instagram.com Googlebot crawl                 -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='www.instagram.com', port=443): Max retries exceeded with url: /gopayindonesia/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[GoPay      ] [Instagram   ] engagement-based likes estimate               -> failed
+    detail: per-post like data not available without an authenticated session
+[ShopeePay  ] [TikTok      ] countik.com                                   -> failed
+    detail: https://countik.com/tiktok-live-follower-count/shopeepay_id -> ProxyError: HTTPSConnectionPool(host='countik.com', port=443): Max retries exceeded with url: /tiktok-live-follower-count/shopeepay_id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[ShopeePay  ] [TikTok      ] countik.com                                   -> failed
+    detail: https://countik.com/live-follower-count/shopeepay_id -> ProxyError: HTTPSConnectionPool(host='countik.com', port=443): Max retries exceeded with url: /live-follower-count/shopeepay_id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[ShopeePay  ] [TikTok      ] countik.com                                   -> failed
+    detail: https://countik.com/@shopeepay_id -> ProxyError: HTTPSConnectionPool(host='countik.com', port=443): Max retries exceeded with url: /@shopeepay_id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[ShopeePay  ] [TikTok      ] tiktok.com embedded JSON                      -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='www.tiktok.com', port=443): Max retries exceeded with url: /@shopeepay_id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[Dana       ] [TikTok      ] countik.com                                   -> failed
+    detail: https://countik.com/tiktok-live-follower-count/dana.indonesia -> ProxyError: HTTPSConnectionPool(host='countik.com', port=443): Max retries exceeded with url: /tiktok-live-follower-count/dana.indonesia (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[Dana       ] [TikTok      ] countik.com                                   -> failed
+    detail: https://countik.com/live-follower-count/dana.indonesia -> ProxyError: HTTPSConnectionPool(host='countik.com', port=443): Max retries exceeded with url: /live-follower-count/dana.indonesia (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[Dana       ] [TikTok      ] countik.com                                   -> failed
+    detail: https://countik.com/@dana.indonesia -> ProxyError: HTTPSConnectionPool(host='countik.com', port=443): Max retries exceeded with url: /@dana.indonesia (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[Dana       ] [TikTok      ] tiktok.com embedded JSON                      -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='www.tiktok.com', port=443): Max retries exceeded with url: /@dana.indonesia (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[OVO        ] [TikTok      ] countik.com                                   -> failed
+    detail: https://countik.com/tiktok-live-follower-count/ovo.id -> ProxyError: HTTPSConnectionPool(host='countik.com', port=443): Max retries exceeded with url: /tiktok-live-follower-count/ovo.id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[OVO        ] [TikTok      ] countik.com                                   -> failed
+    detail: https://countik.com/live-follower-count/ovo.id -> ProxyError: HTTPSConnectionPool(host='countik.com', port=443): Max retries exceeded with url: /live-follower-count/ovo.id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[OVO        ] [TikTok      ] countik.com                                   -> failed
+    detail: https://countik.com/@ovo.id -> ProxyError: HTTPSConnectionPool(host='countik.com', port=443): Max retries exceeded with url: /@ovo.id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[OVO        ] [TikTok      ] tiktok.com embedded JSON                      -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='www.tiktok.com', port=443): Max retries exceeded with url: /@ovo.id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[GoPay      ] [TikTok      ] countik.com                                   -> failed
+    detail: https://countik.com/tiktok-live-follower-count/gopayindonesia -> ProxyError: HTTPSConnectionPool(host='countik.com', port=443): Max retries exceeded with url: /tiktok-live-follower-count/gopayindonesia (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[GoPay      ] [TikTok      ] countik.com                                   -> failed
+    detail: https://countik.com/live-follower-count/gopayindonesia -> ProxyError: HTTPSConnectionPool(host='countik.com', port=443): Max retries exceeded with url: /live-follower-count/gopayindonesia (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[GoPay      ] [TikTok      ] countik.com                                   -> failed
+    detail: https://countik.com/@gopayindonesia -> ProxyError: HTTPSConnectionPool(host='countik.com', port=443): Max retries exceeded with url: /@gopayindonesia (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[GoPay      ] [TikTok      ] tiktok.com embedded JSON                      -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='www.tiktok.com', port=443): Max retries exceeded with url: /@gopayindonesia (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[ShopeePay  ] [Facebook    ] facebook.com Googlebot crawl                  -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='www.facebook.com', port=443): Max retries exceeded with url: /shopeepayid (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[Dana       ] [Facebook    ] facebook.com Googlebot crawl                  -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='www.facebook.com', port=443): Max retries exceeded with url: /danawallet (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[OVO        ] [Facebook    ] facebook.com Googlebot crawl                  -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='www.facebook.com', port=443): Max retries exceeded with url: /OVOIDN (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[GoPay      ] [Facebook    ] facebook.com Googlebot crawl                  -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='www.facebook.com', port=443): Max retries exceeded with url: /gopayindonesia (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[ShopeePay  ] [X (Twitter) ] mediamister.com                               -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='mediamister.com', port=443): Max retries exceeded with url: /free-twitter-follower-count?username=ShopeePay_ID (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[ShopeePay  ] [X (Twitter) ] circleboom.com                                -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='circleboom.com', port=443): Max retries exceeded with url: /tools/twitter-follower-count?username=ShopeePay_ID (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[ShopeePay  ] [X (Twitter) ] x.com Googlebot crawl                         -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='x.com', port=443): Max retries exceeded with url: /ShopeePay_ID (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[Dana       ] [X (Twitter) ] mediamister.com                               -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='mediamister.com', port=443): Max retries exceeded with url: /free-twitter-follower-count?username=danawallet (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[Dana       ] [X (Twitter) ] circleboom.com                                -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='circleboom.com', port=443): Max retries exceeded with url: /tools/twitter-follower-count?username=danawallet (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[Dana       ] [X (Twitter) ] x.com Googlebot crawl                         -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='x.com', port=443): Max retries exceeded with url: /danawallet (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[OVO        ] [X (Twitter) ] mediamister.com                               -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='mediamister.com', port=443): Max retries exceeded with url: /free-twitter-follower-count?username=ovo_id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[OVO        ] [X (Twitter) ] circleboom.com                                -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='circleboom.com', port=443): Max retries exceeded with url: /tools/twitter-follower-count?username=ovo_id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[OVO        ] [X (Twitter) ] x.com Googlebot crawl                         -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='x.com', port=443): Max retries exceeded with url: /ovo_id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[GoPay      ] [X (Twitter) ] mediamister.com                               -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='mediamister.com', port=443): Max retries exceeded with url: /free-twitter-follower-count?username=gopayindonesia (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[GoPay      ] [X (Twitter) ] circleboom.com                                -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='circleboom.com', port=443): Max retries exceeded with url: /tools/twitter-follower-count?username=gopayindonesia (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[GoPay      ] [X (Twitter) ] x.com Googlebot crawl                         -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='x.com', port=443): Max retries exceeded with url: /gopayindonesia (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[ShopeePay  ] [Threads     ] threads.net Googlebot crawl                   -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='www.threads.net', port=443): Max retries exceeded with url: /@shopeepay_id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[Dana       ] [Threads     ] threads.net Googlebot crawl                   -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='www.threads.net', port=443): Max retries exceeded with url: /@dana.id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[OVO        ] [Threads     ] threads.net Googlebot crawl                   -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='www.threads.net', port=443): Max retries exceeded with url: /@ovo_id (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
+[GoPay      ] [Threads     ] threads.net Googlebot crawl                   -> failed
+    detail: ProxyError: HTTPSConnectionPool(host='www.threads.net', port=443): Max retries exceeded with url: /@gopayindonesia (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))
